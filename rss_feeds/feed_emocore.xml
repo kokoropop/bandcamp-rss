@@ -5,20 +5,20 @@
 <link>https://bandcamp.com/discover/emocore/digital?s=new</link>
 <description>New emocore releases</description>
 <item>
-<title>Innermeans – Demo</title>
-<link>https://milepost.bandcamp.com/album/demo-2</link>
-<guid isPermaLink="true">https://milepost.bandcamp.com/album/demo-2</guid>
-<pubDate>Mon, 01 Jan 1996 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a3433138114_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a3433138114_10.jpg" /><br/>Innermeans – Demo]]></description>
-</item>
-<item>
 <title>hunni – conception</title>
 <link>https://hunni999.bandcamp.com/album/conception</link>
 <guid isPermaLink="true">https://hunni999.bandcamp.com/album/conception</guid>
 <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a1293595065_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a1293595065_10.jpg" /><br/>hunni – conception]]></description>
+</item>
+<item>
+<title>Innermeans – Demo</title>
+<link>https://milepost.bandcamp.com/album/demo-2</link>
+<guid isPermaLink="true">https://milepost.bandcamp.com/album/demo-2</guid>
+<pubDate>Mon, 01 Jan 1996 00:00:00 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a3433138114_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a3433138114_10.jpg" /><br/>Innermeans – Demo]]></description>
 </item>
 <item>
 <title>The Universal Indicator – Never Hit The Wrong</title>
@@ -421,14 +421,6 @@
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a1474040754_10.jpg" /><br/>Unwanted Superheroes – The 2006 Summer EP]]></description>
 </item>
 <item>
-<title>T.H.E.B. – MudendrobaaulogiQ Vol 1</title>
-<link>https://theb-music.bandcamp.com/album/mudendrobaaulogiq-vol-1</link>
-<guid isPermaLink="true">https://theb-music.bandcamp.com/album/mudendrobaaulogiq-vol-1</guid>
-<pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a3526145341_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a3526145341_10.jpg" /><br/>T.H.E.B. – MudendrobaaulogiQ Vol 1]]></description>
-</item>
-<item>
 <title>WOOD – songlines</title>
 <link>https://woodfrequence.bandcamp.com/album/songlines</link>
 <guid isPermaLink="true">https://woodfrequence.bandcamp.com/album/songlines</guid>
@@ -723,6 +715,14 @@
 <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a210145530_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a210145530_10.jpg" /><br/>Beautiful Places, Terrible People – Life Is Cruel]]></description>
+</item>
+<item>
+<title>CORMORANTS – EP 2026 Seelenbinder Sessions</title>
+<link>https://cormorants.bandcamp.com/album/ep-2026-seelenbinder-sessions</link>
+<guid isPermaLink="true">https://cormorants.bandcamp.com/album/ep-2026-seelenbinder-sessions</guid>
+<pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a1582908083_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a1582908083_10.jpg" /><br/>CORMORANTS – EP 2026 Seelenbinder Sessions]]></description>
 </item>
 </channel>
 </rss>
