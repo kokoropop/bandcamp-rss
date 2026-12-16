@@ -5,12 +5,12 @@
 <link>https://bandcamp.com/discover/postpunk/digital?s=new</link>
 <description>New postpunk releases</description>
 <item>
-<title>Minos – La Horde</title>
-<link>https://minos2.bandcamp.com/album/la-horde</link>
-<guid isPermaLink="true">https://minos2.bandcamp.com/album/la-horde</guid>
-<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a324413135_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a324413135_10.jpg" /><br/>Minos – La Horde]]></description>
+<title>Goodman/Phillips Duo – With(out) Form(ulae)</title>
+<link>https://knotwilg.bandcamp.com/album/with-out-form-ulae</link>
+<guid isPermaLink="true">https://knotwilg.bandcamp.com/album/with-out-form-ulae</guid>
+<pubDate>Sun, 31 Jan 2027 00:00:00 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a3002805938_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a3002805938_10.jpg" /><br/>Goodman/Phillips Duo – With(out) Form(ulae)]]></description>
 </item>
 <item>
 <title>KAIRòS – KAIRóS</title>
@@ -685,14 +685,6 @@
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a3168947025_10.jpg" /><br/>Csaknekedkristály – Sósborszeszkazán]]></description>
 </item>
 <item>
-<title>Арты – Вне</title>
-<link>https://artefakis.bandcamp.com/album/--31</link>
-<guid isPermaLink="true">https://artefakis.bandcamp.com/album/--31</guid>
-<pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a832839448_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a832839448_10.jpg" /><br/>Арты – Вне]]></description>
-</item>
-<item>
 <title>KON D GORIAN – KDG</title>
 <link>https://kdgmusic1.bandcamp.com/album/kdg</link>
 <guid isPermaLink="true">https://kdgmusic1.bandcamp.com/album/kdg</guid>
@@ -715,6 +707,14 @@
 <pubDate>Wed, 11 Nov 2026 17:33:23 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a3854201808_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a3854201808_10.jpg" /><br/>ŁAD – My też pobłądziliśmy]]></description>
+</item>
+<item>
+<title>MAEVE – Sacrifice</title>
+<link>https://maevecymru.bandcamp.com/album/sacrifice</link>
+<guid isPermaLink="true">https://maevecymru.bandcamp.com/album/sacrifice</guid>
+<pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a3975239940_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a3975239940_10.jpg" /><br/>MAEVE – Sacrifice]]></description>
 </item>
 </channel>
 </rss>
