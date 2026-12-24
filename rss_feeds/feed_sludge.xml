@@ -5,6 +5,14 @@
 <link>https://bandcamp.com/discover/sludge/digital?s=new</link>
 <description>New sludge releases</description>
 <item>
+<title>Yapō – Bétail</title>
+<link>https://yapomusic.bandcamp.com/album/b-tail</link>
+<guid isPermaLink="true">https://yapomusic.bandcamp.com/album/b-tail</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a1018093417_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a1018093417_10.jpg" /><br/>Yapō – Bétail]]></description>
+</item>
+<item>
 <title>IRÖNxLÜNG – Cannapocryphon</title>
 <link>https://tinghettorecords.bandcamp.com/album/cannapocryphon</link>
 <guid isPermaLink="true">https://tinghettorecords.bandcamp.com/album/cannapocryphon</guid>
@@ -32,7 +40,7 @@
 <title>ZWARTE TONG – laatste maal</title>
 <link>https://themonstergateexperiments.bandcamp.com/album/laatste-maal</link>
 <guid isPermaLink="true">https://themonstergateexperiments.bandcamp.com/album/laatste-maal</guid>
-<pubDate>Wed, 23 Dec 2026 12:57:34 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a3537090490_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a3537090490_10.jpg" /><br/>ZWARTE TONG – laatste maal]]></description>
 </item>
@@ -571,14 +579,6 @@
 <pubDate>Thu, 10 Dec 2026 04:18:16 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a820143056_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a820143056_10.jpg" /><br/>ЛОЖКА ДЁГТЯ – ЖАЖДА]]></description>
-</item>
-<item>
-<title>Decay Country – MIASOL</title>
-<link>https://nipahrecords.bandcamp.com/album/miasol</link>
-<guid isPermaLink="true">https://nipahrecords.bandcamp.com/album/miasol</guid>
-<pubDate>Mon, 12 May 2025 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a404794822_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a404794822_10.jpg" /><br/>Decay Country – MIASOL]]></description>
 </item>
 </channel>
 </rss>
