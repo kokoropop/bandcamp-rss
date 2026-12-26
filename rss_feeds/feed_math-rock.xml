@@ -5,6 +5,22 @@
 <link>https://bandcamp.com/discover/math-rock/digital?s=new</link>
 <description>New math-rock releases</description>
 <item>
+<title>bloomscade – Demo</title>
+<link>https://bloomscade.bandcamp.com/album/demo</link>
+<guid isPermaLink="true">https://bloomscade.bandcamp.com/album/demo</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a3981980505_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a3981980505_10.jpg" /><br/>bloomscade – Demo]]></description>
+</item>
+<item>
+<title>Children's Hour – Flesh</title>
+<link>https://theflywire.bandcamp.com/album/flesh</link>
+<guid isPermaLink="true">https://theflywire.bandcamp.com/album/flesh</guid>
+<pubDate>Sat, 01 Jan 1983 00:00:00 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a3321761953_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a3321761953_10.jpg" /><br/>Children's Hour – Flesh]]></description>
+</item>
+<item>
 <title>Radiant Quest</title>
 <link>https://radiantquest.bandcamp.com/album/radiant-quest</link>
 <guid isPermaLink="true">https://radiantquest.bandcamp.com/album/radiant-quest</guid>
@@ -147,14 +163,6 @@
 <pubDate>Fri, 22 Jan 2027 00:00:00 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a336385496_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a336385496_10.jpg" /><br/>Wooden Bells – Goddess of History, Genius of Peace]]></description>
-</item>
-<item>
-<title>bloomscade – Demo</title>
-<link>https://bloomscade.bandcamp.com/album/demo</link>
-<guid isPermaLink="true">https://bloomscade.bandcamp.com/album/demo</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a3981980505_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a3981980505_10.jpg" /><br/>bloomscade – Demo]]></description>
 </item>
 <item>
 <title>FROG! – &lt;1000</title>
@@ -723,14 +731,6 @@
 <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a1575907408_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a1575907408_10.jpg" /><br/>Ganymede – Salinity - Single]]></description>
-</item>
-<item>
-<title>ME – Greyscale</title>
-<link>https://mesoloartist.bandcamp.com/album/greyscale</link>
-<guid isPermaLink="true">https://mesoloartist.bandcamp.com/album/greyscale</guid>
-<pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a2519397231_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a2519397231_10.jpg" /><br/>ME – Greyscale]]></description>
 </item>
 </channel>
 </rss>
