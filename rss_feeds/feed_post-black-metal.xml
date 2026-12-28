@@ -5,14 +5,6 @@
 <link>https://bandcamp.com/discover/post-black-metal/digital?s=new</link>
 <description>New post-black-metal releases</description>
 <item>
-<title>Vallendusk – Steadfast</title>
-<link>https://vallenduskmusic.bandcamp.com/album/steadfast</link>
-<guid isPermaLink="true">https://vallenduskmusic.bandcamp.com/album/steadfast</guid>
-<pubDate>Fri, 29 Jan 2027 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a1826973037_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a1826973037_10.jpg" /><br/>Vallendusk – Steadfast]]></description>
-</item>
-<item>
 <title>Korah – Year Zero</title>
 <link>https://korah.bandcamp.com/album/year-zero</link>
 <guid isPermaLink="true">https://korah.bandcamp.com/album/year-zero</guid>
@@ -24,7 +16,7 @@
 <title>Jefflicado – E eu já não estava mais lá</title>
 <link>https://spiritsoftheairrecords.bandcamp.com/album/e-eu-j-n-o-estava-mais-l</link>
 <guid isPermaLink="true">https://spiritsoftheairrecords.bandcamp.com/album/e-eu-j-n-o-estava-mais-l</guid>
-<pubDate>Sat, 26 Dec 2026 19:53:05 +0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a737462153_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a737462153_10.jpg" /><br/>Jefflicado – E eu já não estava mais lá]]></description>
 </item>
@@ -32,7 +24,7 @@
 <title>Misery Hollow – Knight Stories</title>
 <link>https://spiritsoftheairrecords.bandcamp.com/album/knight-stories</link>
 <guid isPermaLink="true">https://spiritsoftheairrecords.bandcamp.com/album/knight-stories</guid>
-<pubDate>Sat, 26 Dec 2026 19:53:01 +0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a4127072886_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a4127072886_10.jpg" /><br/>Misery Hollow – Knight Stories]]></description>
 </item>
@@ -365,6 +357,14 @@
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a3662716824_10.jpg" /><br/>Место Для Курения – Бясконцы Вечны Смутак]]></description>
 </item>
 <item>
+<title>Mörkhall – Convulsing Above the Ground</title>
+<link>https://morkhall.bandcamp.com/album/convulsing-above-the-ground</link>
+<guid isPermaLink="true">https://morkhall.bandcamp.com/album/convulsing-above-the-ground</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a2138892506_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a2138892506_10.jpg" /><br/>Mörkhall – Convulsing Above the Ground]]></description>
+</item>
+<item>
 <title>Dysphrenia – Elegy for a Dead End</title>
 <link>https://dysphrenia.bandcamp.com/album/elegy-for-a-dead-end</link>
 <guid isPermaLink="true">https://dysphrenia.bandcamp.com/album/elegy-for-a-dead-end</guid>
@@ -435,6 +435,14 @@
 <pubDate>Fri, 05 Mar 2027 00:00:00 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a1040936023_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a1040936023_10.jpg" /><br/>Vorga – The Descent]]></description>
+</item>
+<item>
+<title>Mörkhall – Pus in Mortal Wounds</title>
+<link>https://morkhall.bandcamp.com/album/pus-in-mortal-wounds</link>
+<guid isPermaLink="true">https://morkhall.bandcamp.com/album/pus-in-mortal-wounds</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a2549057302_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a2549057302_10.jpg" /><br/>Mörkhall – Pus in Mortal Wounds]]></description>
 </item>
 <item>
 <title>Theotoxin – Liber Quintus - Curse Unfold</title>
@@ -525,12 +533,20 @@
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a4266424645_10.jpg" /><br/>Korah – From Beyond]]></description>
 </item>
 <item>
-<title>Mörkhall – Convulsing Above the Ground</title>
-<link>https://morkhall.bandcamp.com/album/convulsing-above-the-ground</link>
-<guid isPermaLink="true">https://morkhall.bandcamp.com/album/convulsing-above-the-ground</guid>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a2138892506_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a2138892506_10.jpg" /><br/>Mörkhall – Convulsing Above the Ground]]></description>
+<title>Mörkhall – A Stranger</title>
+<link>https://morkhall.bandcamp.com/album/a-stranger</link>
+<guid isPermaLink="true">https://morkhall.bandcamp.com/album/a-stranger</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a548583198_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a548583198_10.jpg" /><br/>Mörkhall – A Stranger]]></description>
+</item>
+<item>
+<title>Mörkhall – Do I Deserve Mercy?</title>
+<link>https://morkhall.bandcamp.com/album/do-i-deserve-mercy</link>
+<guid isPermaLink="true">https://morkhall.bandcamp.com/album/do-i-deserve-mercy</guid>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a810843817_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a810843817_10.jpg" /><br/>Mörkhall – Do I Deserve Mercy?]]></description>
 </item>
 <item>
 <title>MPAK – Fear will conquer us all</title>
@@ -539,14 +555,6 @@
 <pubDate>Fri, 29 Jan 2027 00:00:00 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a1290711010_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a1290711010_10.jpg" /><br/>MPAK – Fear will conquer us all]]></description>
-</item>
-<item>
-<title>Mörkhall – Pus in Mortal Wounds</title>
-<link>https://morkhall.bandcamp.com/album/pus-in-mortal-wounds</link>
-<guid isPermaLink="true">https://morkhall.bandcamp.com/album/pus-in-mortal-wounds</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a2549057302_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a2549057302_10.jpg" /><br/>Mörkhall – Pus in Mortal Wounds]]></description>
 </item>
 <item>
 <title>Léan – Meristeme</title>
@@ -651,14 +659,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a3135487939_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a3135487939_10.jpg" /><br/>Pacification – The Sorrow Of Youth]]></description>
-</item>
-<item>
-<title>Lux – In the Clearing</title>
-<link>https://luxpbm.bandcamp.com/album/in-the-clearing</link>
-<guid isPermaLink="true">https://luxpbm.bandcamp.com/album/in-the-clearing</guid>
-<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a1939620267_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a1939620267_10.jpg" /><br/>Lux – In the Clearing]]></description>
 </item>
 </channel>
 </rss>
