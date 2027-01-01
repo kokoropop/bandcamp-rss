@@ -5,6 +5,14 @@
 <link>https://bandcamp.com/discover/doomgaze/digital?s=new</link>
 <description>New doomgaze releases</description>
 <item>
+<title>ATRIA.0 – Shed</title>
+<link>https://atria1.bandcamp.com/album/shed</link>
+<guid isPermaLink="true">https://atria1.bandcamp.com/album/shed</guid>
+<pubDate>Fri, 01 Jan 2027 05:00:04 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a3604521294_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a3604521294_10.jpg" /><br/>ATRIA.0 – Shed]]></description>
+</item>
+<item>
 <title>History History – Vitriol</title>
 <link>https://historyhistory.bandcamp.com/album/vitriol</link>
 <guid isPermaLink="true">https://historyhistory.bandcamp.com/album/vitriol</guid>
@@ -91,6 +99,14 @@
 <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a1482449121_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a1482449121_10.jpg" /><br/>Never Knows Best – Demo 2026]]></description>
+</item>
+<item>
+<title>Aura Abnormal – Music for Summoning Demons</title>
+<link>https://auraabnormal.bandcamp.com/album/music-for-summoning-demons</link>
+<guid isPermaLink="true">https://auraabnormal.bandcamp.com/album/music-for-summoning-demons</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a2050038773_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a2050038773_10.jpg" /><br/>Aura Abnormal – Music for Summoning Demons]]></description>
 </item>
 <item>
 <title>Blurred City Lights – Restless EP</title>
@@ -333,6 +349,14 @@
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a2732361515_10.jpg" /><br/>Alpha du Centaure – Laughfall]]></description>
 </item>
 <item>
+<title>Box Bug – Trust EP</title>
+<link>https://boxelderbug.bandcamp.com/album/trust-ep</link>
+<guid isPermaLink="true">https://boxelderbug.bandcamp.com/album/trust-ep</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<enclosure url="https://f4.bcbits.com/img/a4154494917_10.jpg" length="0" type="image/jpeg" />
+<description><![CDATA[<img src="https://f4.bcbits.com/img/a4154494917_10.jpg" /><br/>Box Bug – Trust EP]]></description>
+</item>
+<item>
 <title>Sleeping Rabbits – Dreams of Falling, Forever</title>
 <link>https://9hammer.bandcamp.com/album/dreams-of-falling-forever</link>
 <guid isPermaLink="true">https://9hammer.bandcamp.com/album/dreams-of-falling-forever</guid>
@@ -371,14 +395,6 @@
 <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a800363964_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a800363964_10.jpg" /><br/>eeajik – 신앙 - tenebrae]]></description>
-</item>
-<item>
-<title>Box Bug – Trust EP</title>
-<link>https://boxelderbug.bandcamp.com/album/trust-ep</link>
-<guid isPermaLink="true">https://boxelderbug.bandcamp.com/album/trust-ep</guid>
-<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a4154494917_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a4154494917_10.jpg" /><br/>Box Bug – Trust EP]]></description>
 </item>
 <item>
 <title>Forest of Despair</title>
@@ -627,22 +643,6 @@
 <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
 <enclosure url="https://f4.bcbits.com/img/a3996711844_10.jpg" length="0" type="image/jpeg" />
 <description><![CDATA[<img src="https://f4.bcbits.com/img/a3996711844_10.jpg" /><br/>Margarita – Abysses of Melancholia]]></description>
-</item>
-<item>
-<title>Ulma – BEO</title>
-<link>https://ulmaeire.bandcamp.com/album/beo</link>
-<guid isPermaLink="true">https://ulmaeire.bandcamp.com/album/beo</guid>
-<pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a1936441423_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a1936441423_10.jpg" /><br/>Ulma – BEO]]></description>
-</item>
-<item>
-<title>Of Lanterns – 10/10/2013</title>
-<link>https://oflanterns.bandcamp.com/album/10-10-2013</link>
-<guid isPermaLink="true">https://oflanterns.bandcamp.com/album/10-10-2013</guid>
-<pubDate>Thu, 10 Oct 2013 00:00:00 +0000</pubDate>
-<enclosure url="https://f4.bcbits.com/img/a3364099564_10.jpg" length="0" type="image/jpeg" />
-<description><![CDATA[<img src="https://f4.bcbits.com/img/a3364099564_10.jpg" /><br/>Of Lanterns – 10/10/2013]]></description>
 </item>
 </channel>
 </rss>
